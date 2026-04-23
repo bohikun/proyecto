@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardiología · Hospital Tilin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <style>
+    body { background-color: #F9F6F0; font-size: 18px; }
+    .font-serif { font-family: 'Cormorant Garamond', serif; }
+    .side-menu { transition: transform 0.3s ease-in-out; }
+    .btn-primary {
+      background-color: #D4AF37; color: #1D2A35; font-weight: 700; padding: 1rem 2rem;
+      border-radius: 9999px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+      transition: all 0.3s ease; display: inline-block; text-align: center; font-size: 1.125rem;
+    }
+    .btn-primary:hover { background-color: #c4a02e; transform: scale(1.05); }
+    p, li { font-size: 1.125rem; line-height: 1.6; color: #2A3B4C; }
+    h1, h2, h3 { font-weight: 700; }
+  </style>
+</head>
+<body class="text-[#2A3B4C]">
+
+<button id="menuBtn" class="fixed top-6 left-6 z-50 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-white/40 text-[#2A3B4C] hover:bg-white transition">
+  <i class="fas fa-bars text-2xl"></i>
+</button>
+
+<div id="sideMenu" class="side-menu fixed top-0 left-0 h-full w-80 bg-white shadow-2xl z-50 transform -translate-x-full border-r border-[#E8D5C4] flex flex-col">
+  <div class="p-6 border-b border-[#E8D5C4] flex items-center justify-between">
+    <span class="font-serif font-bold text-2xl text-[#2A3B4C]">Hospital Tilin</span>
+    <button id="closeMenuBtn" class="text-[#2A3B4C] hover:text-[#D4AF37] transition"><i class="fas fa-times text-2xl"></i></button>
+  </div>
+  <div class="flex-1 overflow-y-auto py-6 px-4 space-y-2">
+    <a href="index.html" class="block px-4 py-3 rounded-xl text-lg font-medium text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition">Inicio</a>
+    <a href="about.html" class="block px-4 py-3 rounded-xl text-lg font-medium text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition">Nosotros</a>
+    <div class="pt-2">
+      <p class="px-4 py-2 text-sm uppercase tracking-wider text-[#5A6B7C] font-semibold">Servicios</p>
+      <a href="services.html" class="block px-4 py-3 rounded-xl text-base text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition pl-8">Todos los servicios</a>
+      <a href="cardiology.html" class="block px-4 py-3 rounded-xl text-base text-[#D4AF37] bg-[#D4AF37]/10 transition pl-8">Cardiología</a>
+      <a href="pediatrics.html" class="block px-4 py-3 rounded-xl text-base text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition pl-8">Pediatría</a>
+      <a href="emergency.html" class="block px-4 py-3 rounded-xl text-base text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition pl-8">Emergencias</a>
+    </div>
+    <a href="doctors.html" class="block px-4 py-3 rounded-xl text-lg font-medium text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition">Médicos</a>
+    <a href="clinical-file.html" class="block px-4 py-3 rounded-xl text-lg font-medium text-[#2A3B4C] hover:bg-[#D4AF37]/10 hover:text-[#D4AF37] transition">Archivo Clínico</a>
+    <a href="appointments.html" class="block px-4 py-3 rounded-xl text-lg font-medium bg-[#2A3B4C] text-white hover:bg-[#1D2A35] transition mt-4 text-center">Citas</a>
+  </div>
+  <div class="p-6 border-t border-[#E8D5C4] text-sm text-[#5A6B7C]">
+    <p class="flex items-center gap-2"><i class="fas fa-phone text-[#D4AF37]"></i> +52 1 998 304 3032</p>
+    <p class="flex items-center gap-2 mt-1"><i class="fas fa-clock text-[#D4AF37]"></i> 24/7 Emergencias</p>
+  </div>
+</div>
+<div id="menuOverlay" class="fixed inset-0 bg-black/30 backdrop-blur-sm z-40 hidden"></div>
+
+<div class="h-24"></div>
+
+<div class="relative bg-cover bg-center h-80 flex items-center" style="background-image: linear-gradient(rgba(42,59,76,0.8), rgba(42,59,76,0.8)), url('https://images.unsplash.com/photo-1559757175-5700dde675bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');" data-aos="fade-down">
+  <div class="max-w-7xl mx-auto px-4 text-white text-center w-full">
+    <h1 class="text-5xl md:text-7xl font-serif font-bold mb-2">Cardiología</h1>
+    <p class="text-2xl text-[#E8D5C4]">Cuidamos tu corazón con tecnología de vanguardia</p>
+  </div>
+</div>
+
+<main class="max-w-7xl mx-auto px-4 py-16">
+  <div class="flex flex-col md:flex-row gap-8 items-center mb-12" data-aos="fade-right">
+    <div class="md:w-1/2">
+      <h2 class="text-4xl font-serif font-bold text-[#2A3B4C] mb-4">¿Qué ofrecemos?</h2>
+      <p class="text-[#2A3B4C] mb-4">Nuestro departamento cuenta con especialistas altamente capacitados y equipos de última generación para el diagnóstico y tratamiento de enfermedades cardiovasculares.</p>
+      <ul class="space-y-2 text-lg">
+        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-[#D4AF37]"></i> Electrocardiograma</li>
+        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-[#D4AF37]"></i> Ecocardiograma Doppler</li>
+        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-[#D4AF37]"></i> Prueba de esfuerzo</li>
+        <li class="flex items-center gap-2"><i class="fas fa-check-circle text-[#D4AF37]"></i> Holter 24/48h</li>
+      </ul>
+    </div>
+    <div class="md:w-1/2"><img src="C1.jpg" alt="Cardiología" class="rounded-3xl shadow-xl w-full object-cover h-80 border-4 border-white"></div>
+  </div>
+
+  <div data-aos="fade-up">
+    <h3 class="text-3xl font-serif font-bold text-[#2A3B4C] mb-6">Especialistas en Cardiología</h3>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-white p-5 rounded-2xl border border-[#E8D5C4] flex items-center gap-4 shadow-md">
+        <img src="Pug1.png" class="w-20 h-20 rounded-full object-cover border-2 border-[#D4AF37]">
+        <div><p class="font-bold text-xl">Dr. PugJG</p><p class="text-[#D4AF37] font-medium">Cardiología Intervencionista</p><a href="doctors.html#garcia" class="text-[#2A3B4C] hover:underline text-lg">Ver perfil →</a></div>
+      </div>
+      <div class="bg-white p-5 rounded-2xl border border-[#E8D5C4] flex items-center gap-4 shadow-md">
+        <img src="Pug2.png" class="w-20 h-20 rounded-full object-cover border-2 border-[#D4AF37]">
+        <div><p class="font-bold text-xl">Dra. Ana Martínez</p><p class="text-[#D4AF37] font-medium">Cardiología Pediátrica</p><a href="doctors.html#martinez" class="text-[#2A3B4C] hover:underline text-lg">Ver perfil →</a></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="bg-[#1D2A35] text-[#E8D5C4] pt-20 pb-10">
+  <div class="max-w-7xl mx-auto px-4"><div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12"><div><h4 class="text-white font-serif font-bold text-3xl"><i class="fas fa-heart-pulse text-[#D4AF37]"></i> Hospital Tilin</h4></div><div><h4 class="text-white font-bold text-xl">Enlaces</h4><ul class="text-base"><li><a href="about.html" class="hover:text-[#D4AF37]">Nosotros</a></li></ul></div><div><h4 class="text-white font-bold text-xl">Servicios</h4><ul class="text-base"><li><a href="cardiology.html" class="hover:text-[#D4AF37]">Cardiología</a></li></ul></div><div><h4 class="text-white font-bold text-xl">Contacto</h4><p class="text-base">+52 1 998 304 3032</p></div></div><div class="border-t border-[#2A3B4C] pt-8 text-center text-base"><p>&copy; 2025 Hospital Hospital Tilin.</p></div></div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script><script>AOS.init({once:true});</script>
+<script src="main.js"></script>
+<script>
+  (function() {
+    const menuBtn = document.getElementById('menuBtn'); const closeBtn = document.getElementById('closeMenuBtn'); const sideMenu = document.getElementById('sideMenu'); const overlay = document.getElementById('menuOverlay'); if (!menuBtn) return;
+    function openMenu() { sideMenu.style.transform = 'translateX(0)'; overlay.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    function closeMenu() { sideMenu.style.transform = 'translateX(-100%)'; overlay.classList.add('hidden'); document.body.style.overflow = ''; }
+    menuBtn.addEventListener('click', openMenu); closeBtn.addEventListener('click', closeMenu); overlay.addEventListener('click', closeMenu);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && sideMenu.style.transform === 'translateX(0px)') closeMenu(); });
+  })();
+</script>
+</body>
+</html>
